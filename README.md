@@ -54,47 +54,36 @@ React
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
 
-### 💻 Languages
+<p align="center">
 
-![](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs"/>
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss"/>
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite"/>
 
-### 🎨 Frontend
+<br>
 
-![](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
-![](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss)
-![](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap)
-![](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite)
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js"/>
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase"/>
+<img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react"/>
+<img src="https://img.shields.io/badge/Expo-000000?style=for-the-badge&logo=expo"/>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma"/>
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode"/>
 
-### ⚙️ Backend
-
-![](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-![](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
-![](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
-![](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-![](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase)
-
-### 📱 Mobile
-
-![](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react)
-
-### 🎨 Design
-
-![](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma)
-![](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva)
-
-### ⚡ Tools
-
-![](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
+</p>
 
 
 
