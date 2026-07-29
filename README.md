@@ -20,9 +20,8 @@ I'm a **Creative Software Engineer** passionate about transforming ideas into di
 
 My journey started with crafting beautiful interfaces, but over time it naturally expanded into backend development, cross-platform mobile applications, databases, APIs, and AI-powered solutions.
 
-I enjoy building complete software experiences—from intuitive user interfaces to scalable systems—while continuously exploring modern technologies that solve real-world problems.
+I enjoy building complete software experiences from intuitive user interfaces to scalable systems while continuously exploring modern technologies that solve real-world problems.
 
-> **"Beautiful design attracts people. Great engineering keeps them."**
 
 <br clear="right"/>
 
@@ -85,7 +84,6 @@ React
 ### 📱 Mobile
 
 ![](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react)
-![](https://img.shields.io/badge/Expo-000000?style=for-the-badge&logo=expo)
 
 ### 🎨 Design
 
@@ -96,30 +94,9 @@ React
 
 ![](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
 ![](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
 ![](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
 
----
 
-## 📊 My GitHub Data
-
-- 📦 Public Repositories
-- ⭐ Total Stars
-- 👥 Followers
-
----
-
-## 💻 My Coding Habits
-
-```text
-🌞 Morning     ████████████
-🌤 Afternoon   █████████░░
-🌆 Evening     ██████░░░░░
-🌙 Night       ███░░░░░░░░
-```
-
-
----
 
 ## 📊 GitHub Analytics
 
@@ -139,15 +116,6 @@ React
 
 [![Rohama's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=rohxama&theme=github-dark&hide_border=true)](https://github.com/rohxama)
 
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=rohxama&theme=darkhub&no-frame=true&no-bg=true&margin-w=12&row=1" />
-</p>
-
----
 
 ## 🚀 Featured Projects
 
@@ -160,13 +128,6 @@ React
 
 ---
 
-## 🌍 Open Source
-
-- 🚀 Building useful software that solves real-world problems.
-- 💡 Exploring AI, Automation & Modern Web Technologies.
-- 🌱 Always learning and improving every day.
-
----
 
 ## 👀 Profile Views
 
@@ -200,27 +161,6 @@ React
 
 </p>
 
----
-
-## 💬 Random Dev Quote
-
-<p align="center">
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github_dark)
-
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/rohxama/rohxama/output/github-contribution-grid-snake-dark.svg" alt="Snake animation"/>
-
-</p>
-
----
 
 <div align="center">
 
