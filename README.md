@@ -36,13 +36,21 @@
 
 ---
 
-## 💫 About Me
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
 
-I'm a **Creative Software Engineer** passionate about transforming ideas into modern digital products.
+<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif">
 
-- 🚀 Building modern web applications with clean architecture
-- 📱 Creating cross-platform mobile apps
-- 🤖 Exploring AI-powered products and automation
-- 🎨 Crafting smooth, interactive user experiences
-- 🌱 Always learning new technologies and improving my craft
-- 💡 I enjoy solving real-world problems through software
+I'm a **Creative Software Engineer** who loves turning ideas into meaningful digital products.
+
+Rather than focusing on a single domain, I enjoy building complete experiences—from designing beautiful interfaces to developing scalable applications and exploring AI-powered solutions.
+
+### 🚀 What I'm passionate about
+
+- ✨ Building modern, responsive web applications
+- 📱 Creating cross-platform mobile experiences
+- 🤖 Exploring AI, automation, and smart products
+- 🎨 Crafting smooth animations and intuitive UI/UX
+- 🧩 Solving real-world problems with clean, scalable code
+- 🌱 Continuously learning and experimenting with new technologies
+
+> **"I believe great software is where creativity meets engineering."**
