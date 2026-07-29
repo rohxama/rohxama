@@ -101,15 +101,14 @@ React
 ## 📊 GitHub Analytics
 
 <p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rohxama&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rohxama&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=rohxama&theme=github-dark&hide_border=true" />
+  <img height="170" src="https://streak-stats.demolab.com?user=rohxama&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohxama&layout=compact&theme=github_dark&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohxama&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
-
 ---
 
 ## 📈 Contribution Graph
