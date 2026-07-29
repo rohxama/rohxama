@@ -25,19 +25,17 @@ I enjoy building complete software experiences from intuitive user interfaces to
 
 <br clear="right"/>
 
----
+## 📈 Profile Stats
 
-## ⏱ Code Time
+<p align="center">
 
-<!--START_SECTION:waka-->
+<img src="https://komarev.com/ghpvc/?username=rohxama&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
 
-```text
-No activity tracked yet
-```
+<img src="https://img.shields.io/github/followers/rohxama?label=Followers&style=for-the-badge&color=6A5ACD"/>
 
-<!--END_SECTION:waka-->
+<img src="https://img.shields.io/github/stars/rohxama?affiliations=OWNER&label=Stars&style=for-the-badge&color=F59E0B"/>
 
----
+</p>
 
 ## 📅 This Week I Spent My Time On
 
@@ -113,15 +111,6 @@ React
 ---
 
 
-## 👀 Profile Views
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=rohxama&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
-
-</p>
-
----
 
 ## 🌐 Connect With Me
 
