@@ -1,286 +1,231 @@
 <div align="center">
 
-# Aoa, Hi, Hello, Namaste 👋, I'm Rohama Salfi
+## Aoa, Hi, Hello, Namaste 👋 <br>
+
+# Rohama Salfi
 
 ### Creative Software Engineer • Product Builder • AI Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Building+Modern+Web+Applications;Creating+Cross-Platform+Mobile+Apps;Crafting+Beautiful+Digital+Experiences;Exploring+AI+and+Emerging+Technologies" alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Building+Beautiful+Software;Creating+Modern+Web+Applications;Developing+Cross+Platform+Mobile+Apps;Exploring+Artificial+Intelligence;Designing+Experiences+People+Love" />
 
+</div>
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
+---
 
-<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif">
+## 🚀 About Me
 
-I'm a **Creative Software Engineer** who loves turning ideas into meaningful digital products.
+<img align="right" width="320" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
 
-Rather than focusing on a single domain, I enjoy building complete experiences—from designing beautiful interfaces to developing scalable applications and exploring AI-powered solutions.
+I'm a **Creative Software Engineer** passionate about transforming ideas into digital products that people genuinely enjoy using.
 
-### 🚀 What I'm passionate about
+My journey started with crafting beautiful interfaces, but over time it naturally expanded into backend development, cross-platform mobile applications, databases, APIs, and AI-powered solutions.
 
-- ✨ Building modern, responsive web applications
-- 📱 Creating cross-platform mobile experiences
-- 🤖 Exploring AI, automation, and smart products
-- 🎨 Crafting smooth animations and intuitive UI/UX
-- 🧩 Solving real-world problems with clean, scalable code
-- 🌱 Continuously learning and experimenting with new technologies
+I enjoy building complete software experiences—from intuitive user interfaces to scalable systems—while continuously exploring modern technologies that solve real-world problems.
 
-> **"I believe great software is where creativity meets engineering."**
->
-> ## 🚀 Current Focus
+> **"Beautiful design attracts people. Great engineering keeps them."**
 
-<table>
-<tr>
-<td width="50%">
+<br clear="right"/>
 
-### 💼 Building
-
-- 🤖 AI-Powered Applications
-- 🌐 Full-Stack Web Applications
-- 📱 Cross-Platform Mobile Apps
-- ✨ Modern & Interactive UI/UX
-
-</td>
-
-<td width="50%">
-
-### 🎯 Currently Learning
-
-- 🏗️ System Design
-- ☁️ Cloud Technologies
-- ⚡ Performance Optimization
-- 🧠 Advanced AI Workflows
-
-</td>
-</tr>
-</table>
-
-> **Mission:** Building software that is fast, scalable, visually appealing, and solves real-world problems.
-
-## 🛠️ Tech Stack
-
-### 💻 Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,cpp,python,mysql" />
-</p>
-
-### 🎨 Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,vite" />
-</p>
-
-### ⚙️ Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,supabase" />
-</p>
-
-### 📱 Mobile
-
-<p>
-<img src="https://skillicons.dev/icons?i=react" />
-<img src="https://img.shields.io/badge/Expo-000000?style=for-the-badge&logo=expo&logoColor=white"/>
-</p>
-
-### 🎨 Design
-
-<p>
-<img src="https://skillicons.dev/icons?i=figma,photoshop" />
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
-</p>
-
-### ⚡ Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
-</p>
-
-
-
+---
 
 ## ⏱ Code Time
 
-```text
-Total Coding Time : Coming Soon
-```
-
-
-
-
-## 🤖 AI Coding
+<!--START_SECTION:waka-->
 
 ```text
-AI Assisted Development : Daily
+No activity tracked yet
 ```
 
+<!--END_SECTION:waka-->
 
-
-
-## 📊 My GitHub Data
-
-- 📦 Public Repositories
-- ⭐ Total Stars
-- 🔥 Contributions
-- 👥 Followers
-- 🍴 Forks
-
-
-## 🌙 I'm a Night Owl
-
-```text
-🌞 Morning     ███░░░░░░░░
-🌤 Afternoon   ██████░░░░░
-🌆 Evening     █████████░░
-🌙 Night       ███████░░░░
-```
-
-
+---
 
 ## 📅 This Week I Spent My Time On
 
 ```text
 💻 Programming Languages
-JavaScript █████████░░
+JavaScript
 
-📱 Projects
-AI Assessment Platform
-Winning Product Finder
+📦 Projects
+AI Chatbot
 
-🎨 Design
-Canva
-Figma
+🌐 Frameworks
+React
+```
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Languages
+
+![](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### 🎨 Frontend
+
+![](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
+![](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss)
+![](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap)
+![](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite)
+
+### ⚙️ Backend
+
+![](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
+![](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
+![](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
+![](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
+![](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase)
+
+### 📱 Mobile
+
+![](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react)
+![](https://img.shields.io/badge/Expo-000000?style=for-the-badge&logo=expo)
+
+### 🎨 Design
+
+![](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma)
+![](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva)
+
+### ⚡ Tools
+
+![](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
+![](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
+
+---
+
+## 📊 My GitHub Data
+
+- 📦 Public Repositories
+- ⭐ Total Stars
+- 👥 Followers
+
+---
+
+## 💻 My Coding Habits
+
+```text
+🌞 Morning     ████████████
+🌤 Afternoon   █████████░░
+🌆 Evening     ██████░░░░░
+🌙 Night       ███░░░░░░░░
 ```
 
 
-
-
+---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rohxama&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
-
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=rohxama&theme=github-dark&hide_border=true" />
 </p>
 
 <p align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
-
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohxama&layout=compact&theme=github_dark&hide_border=true" />
 </p>
 
-
-## 🛠 Things I Code With
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,mysql,firebase,git,github,vscode,figma,postman" />
-</p>
-
-<p align="left">
-<img src="https://img.shields.io/badge/Expo-000000?style=for-the-badge&logo=expo&logoColor=white"/>
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
-<img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge"/>
-</p>
-
-
-
-## ⚡ Recent Activity
-
-<!--START_SECTION:activity-->
-
-1. 🎉 Created new repositories
-2. 🚀 Working on AI Projects
-3. 💻 Improving GitHub Profile
-
-<!--END_SECTION:activity-->
-
+---
 
 ## 📈 Contribution Graph
 
-[![Roma's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night)](https://github.com/YOUR_USERNAME)
+[![Rohama's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=rohxama&theme=github-dark&hide_border=true)](https://github.com/rohxama)
 
+---
 
 ## 🏆 GitHub Trophies
 
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&margin-w=10"/>
-
+<img src="https://github-profile-trophy.vercel.app/?username=rohxama&theme=darkhub&no-frame=true&no-bg=true&margin-w=12&row=1" />
 </p>
+
+---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Tech |
-|----------|-------------|------|
-| 🤖 AI Assessment Platform | White-label AI assessment platform | React • Node • MongoDB |
+| 🚀 Project | 💡 Description | ⚙️ Tech Stack |
+|------------|----------------|--------------|
+| 🤖 AI Chatbot | Intelligent chatbot with modern UI & smart responses | JavaScript • HTML • CSS |
 | 📱 Zesty | Cross-platform mobile application | React Native • Expo |
-| 🍽️ Creatix Cafe | Restaurant website | React • Tailwind |
-| 💡 Winning Product Finder | AI-powered product research tool | React • Express |
+| 🍽️ Creatix Cafe | Modern restaurant website with animations | React • Tailwind CSS |
+| 💡 Winning Product Finder | AI-powered winning product finder | React • Node.js • MongoDB |
 
+---
 
 ## 🌍 Open Source
 
-- 🚀 Building useful tools for developers
-- 🌱 Contributing to open-source whenever possible
-- ⭐ Always exploring new technologies
+- 🚀 Building useful software that solves real-world problems.
+- 💡 Exploring AI, Automation & Modern Web Technologies.
+- 🌱 Always learning and improving every day.
 
-## 📊 GitHub Data
+---
 
-- 📦 Public Repositories
-- ⭐ Total Stars
-- 🤝 Followers
-- 🔥 Contributions
-- 💻 Active Projects
-
-## 💡 Engineering Philosophy
-
-> I enjoy building software that blends creativity with engineering.
-
-Every project I work on is an opportunity to create experiences that are fast, intuitive, and enjoyable. Whether it's designing beautiful interfaces, building scalable backend systems, or experimenting with AI, my goal is always the same:
-
-**Build products people genuinely love using.**
-
-## ☕ Fun Facts
-
-- 🌙 I enjoy late-night coding sessions.
-- 🚀 I love turning ideas into products.
-- 🎨 UI animations are my favorite part of development.
-- 🤖 Exploring AI is something I genuinely enjoy.
-- 📱 I like building both web and mobile experiences.
-
-## 🌐 Let's Connect
+## 👀 Profile Views
 
 <p align="center">
 
-<a href="YOUR_PORTFOLIO">
+<img src="https://komarev.com/ghpvc/?username=rohxama&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://rohxama.github.io/My-Portfolio/" target="_blank">
 <img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
-<a href="YOUR_LINKEDIN">
+<a href="https://www.linkedin.com/in/rohxmx/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:rohxama@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/rohxama">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </p>
 
+---
+
+## 💬 Random Dev Quote
+
+<p align="center">
+
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github_dark)
+
+</p>
+
+---
 
 ## 🐍 Contribution Snake
 
 <p align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
+<img src="https://raw.githubusercontent.com/rohxama/rohxama/output/github-contribution-grid-snake-dark.svg" alt="Snake animation"/>
 
 </p>
 
+---
 
+<div align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+*"Building software is not just about writing code — it's about creating experiences that make an impact."*
+
+</div>
