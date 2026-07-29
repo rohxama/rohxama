@@ -94,9 +94,9 @@ React
   <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohxama&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
 </p>
 
-## 📈 Contribution Graph
-
-[![Rohama's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=rohxama&theme=github-dark&hide_border=true)](https://github.com/rohxama)
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rohxama&theme=github-dark&hide_border=true" />
+</p>
 
 
 ## 🚀 Featured Projects
