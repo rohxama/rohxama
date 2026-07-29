@@ -31,7 +31,7 @@ I enjoy building complete software experiences from intuitive user interfaces to
 
 <img src="https://komarev.com/ghpvc/?username=rohxama&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
 
-<img src="https://img.shields.io/github/followers/rohxama?label=Followers&style=for-the-badge&color=6A5ACD"/>
+<img src="https://img.shields.io/github/followers/rohxama?style=for-the-badge&cacheSeconds=300" />
 
 <img src="https://img.shields.io/github/stars/rohxama?affiliations=OWNER&label=Stars&style=for-the-badge&color=F59E0B"/>
 
