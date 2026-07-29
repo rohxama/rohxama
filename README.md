@@ -138,7 +138,4 @@ React
 <div align="center">
 
 ### ⭐ Thanks for visiting my profile!
-
-*"Building software is not just about writing code — it's about creating experiences that make an impact."*
-
 </div>
