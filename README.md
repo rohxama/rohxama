@@ -88,9 +88,6 @@ React
   <img src="https://github-readme-streak-stats-eight.vercel.app/?user=rohxama&theme=github-dark-blue&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rohxama&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
-</p>
 
 
 
