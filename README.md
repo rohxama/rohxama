@@ -54,3 +54,33 @@ Rather than focusing on a single domain, I enjoy building complete experiences�
 - 🌱 Continuously learning and experimenting with new technologies
 
 > **"I believe great software is where creativity meets engineering."**
+>
+> ## 🚀 Current Focus
+
+<table>
+<tr>
+<td width="50%">
+
+### 💼 Building
+
+- 🤖 AI-Powered Applications
+- 🌐 Full-Stack Web Applications
+- 📱 Cross-Platform Mobile Apps
+- ✨ Modern & Interactive UI/UX
+
+</td>
+
+<td width="50%">
+
+### 🎯 Currently Learning
+
+- 🏗️ System Design
+- ☁️ Cloud Technologies
+- ⚡ Performance Optimization
+- 🧠 Advanced AI Workflows
+
+</td>
+</tr>
+</table>
+
+> **Mission:** Building software that is fast, scalable, visually appealing, and solves real-world problems.
