@@ -108,11 +108,7 @@ React
 | 🍽️ Creatix Cafe | Modern restaurant website with animations | React • Tailwind CSS |
 | 💡 Winning Product Finder | AI-powered winning product finder | React • Node.js • MongoDB |
 
----
 
-
-
-## 🌐 Connect With Me
 
 <p align="center">
 
