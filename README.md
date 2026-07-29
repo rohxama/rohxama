@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋, I'm Roma
+# Aoa, Hi, Hello, Namaste 👋, I'm Rohama Salfi
 
 ### Creative Software Engineer • Product Builder • AI Enthusiast
 
