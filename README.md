@@ -106,7 +106,6 @@ React
 | 🤖 AI Chatbot | Intelligent chatbot with modern UI & smart responses | JavaScript • HTML • CSS |
 | 📱 Zesty | Cross-platform mobile application | React Native • Expo |
 | 🍽️ Creatix Cafe | Modern restaurant website with animations | React • Tailwind CSS |
-| 💡 Winning Product Finder | AI-powered winning product finder | React • Node.js • MongoDB |
 
 
 
