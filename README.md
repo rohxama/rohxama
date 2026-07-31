@@ -10,7 +10,7 @@
 
 ## 🚀 About Me
 
-<img align="right" width="230" height= "180" alt="Coding" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
+<img align="right" width="235" height= "180" alt="Coding" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
 
 I'm a **Creative Software Engineer** passionate about transforming ideas into digital products that people genuinely enjoy using.
 
