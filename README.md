@@ -1,9 +1,5 @@
 <div align="center">
 
-## Aoa, Hi, Hello, Namaste 👋 <br>
-
-# Myself Rohama Salfi
-
 ### Creative Software Engineer • Product Builder • AI Enthusiast
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Building+Beautiful+Software;Creating+Modern+Web+Applications;Developing+Cross+Platform+Mobile+Apps;Exploring+Artificial+Intelligence;Designing+Experiences+People+Love" />
