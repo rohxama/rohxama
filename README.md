@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Full-Stack Web Development Projects.<br><br>👯 I’m looking to collaborate on Open Source & Frontend Projects.<br><br>🤝 I’m looking for help with Backend Development & AI Integration.<br><br>🌱 I’m currently learning Next.js, Node.js, MongoDB, and Cloud Deployment.<br><br>💬 Ask me about React, JavaScript, TypeScript, Tailwind CSS, GSAP, and UI/UX Design.<br><br>⚡ Fun fact: I enjoy creating modern, animated, and user-friendly web experiences.
+🔭 I’m currently working on Full-Stack Web Development Projects.<br><br>👯 I’m looking to collaborate on Open Source & Frontend Projects.<br><br>🤝 I’m looking for help with Backend Development & AI Integration.<br><br>🌱 I’m currently learning Next.js, Node.js, MongoDB, and Cloud Deployment.<br><br>💬 Ask me about React, JavaScript, TypeScript, Tailwind CSS, GSAP, and UI/UX Design.<br><br>
 
 
 ## 🌐 Socials:
@@ -11,14 +11,5 @@
 ![](https://github-readme-stats.shion.dev/api?username=rohxama&theme=holi&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=rohxama&theme=holi&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=rohxama&theme=holi&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=rohxama&limit=5&theme=holi&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=rohxama&icon=2&color=8)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
