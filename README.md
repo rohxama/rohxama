@@ -1,3 +1,37 @@
+# Selected projects
+
+## Apps & Platforms
+
+| Project | What I built | Preview |
+| --- | --- | --- |
+| [Zesty](https://github.com/rohxama/Zesty) | A food delivery app built with React and TypeScript. Browse meals, manage a cart and follow an order from checkout to delivery. | [Live demo](https://zestyapp.vercel.app/) |
+| [Creatix](https://github.com/rohxama/Creatix) | A mobile café app built with React Native and Expo, with a drinks menu, shopping cart and order history. | — |
+| [Future Abroad](https://github.com/rohxama/FutureAbroad) | A study abroad website built with Next.js and Payload CMS. Students can explore destinations, university partners and advisory services. | [Live demo](https://future-abroad.vercel.app/) |
+| [DevTown](https://github.com/rohxama/Dev-Town) | A training and internship landing page that brings courses, bootcamps and enrollment options into one place. | [Live demo](https://rohxama.github.io/Dev-Town/) |
+| [RichTV News](https://github.com/rohxama/RichTv-News-Page) | A financial news layout that pairs market coverage with video interviews, related stories and stock alerts. | [Live demo](https://rohxama.github.io/RichTv-News-Page/) |
+
+## Creative Websites
+
+| Project | What I built | Preview |
+| --- | --- | --- |
+| [Sundown Studio](https://github.com/rohxama/Sun-Down-Studio) | A frontend recreation of Sundown Studio with oversized typography, animated gradients and a full-width video showcase. | [Live demo](https://rohxama.github.io/Sun-Down-Studio/) |
+| [Propagande Studio](https://github.com/rohxama/Clone-Propagande-website) | A recreation of Propagande Studio’s portfolio using GSAP to animate the wordmark and scroll a looping project list. | [Live demo](https://propagande-studio-clone.vercel.app/) |
+| [Gallery Website](https://github.com/rohxama/Gallery-Website) | A Next.js photography gallery with a 3D image carousel and GSAP animations that connect the opening sequence to the photo grid. | [Live demo](https://galleryco.vercel.app/) |
+| [Two Good Co](https://github.com/rohxama/Two-Good-Co) | A recreation of Two Good Co’s storefront combining bold typography, video and product photography across shopping and catering sections. | [Live demo](https://rohxama.github.io/Two-Good-Co/) |
+| [PureHub](https://github.com/rohxama/Pure-Hub) | A skincare storefront with animated product photography, a product catalog and a shopping bag. | [Live demo](https://purehub-hazel.vercel.app/) |
+
+## Business Websites
+
+| Project | What I built | Preview |
+| --- | --- | --- |
+| [Boldo](https://github.com/rohxama/Boldo) | A responsive business landing page built with HTML, CSS and JavaScript, featuring dashboard illustrations, service cards and customer stories. | [Live demo](https://rohxama.github.io/Boldo/) |
+| [Remote Dev](https://github.com/rohxama/Remote-Dev) | A hiring website for companies looking for remote developers, with team profiles, work samples and a call booking prompt. | [Live demo](https://rohxama.github.io/Remote-Dev/) |
+| [Viztrust](https://github.com/rohxama/Viztrust) | A digital banking landing page that pairs card illustrations with service highlights, customer metrics and app download prompts. | [Live demo](https://rohxama.github.io/Viztrust/) |
+| [Real Estate](https://github.com/rohxama/Real-Estate) | Estatia is a luxury real estate website built with Astro. Architectural photography, editorial typography and property search controls guide the page. | — |
+| [Peax Athletics](https://github.com/rohxama/Peax-Athletics) | A product landing page for weighted jump ropes, pairing action photography with product details and a direct path to the shop. | [Live demo](https://rohxama.github.io/Peax-Athletics/) |
+
+---
+
 # 💫 About Me:
 🔭 I’m currently working on Full-Stack Web Development Projects.<br><br>👯 I’m looking to collaborate on Open Source & Frontend Projects.<br><br>🤝 I’m looking for help with Backend Development & AI Integration.<br><br>🌱 I’m currently learning Next.js, Node.js, MongoDB, and Cloud Deployment.<br><br>💬 Ask me about React, JavaScript, TypeScript, Tailwind CSS, GSAP, and UI/UX Design.<br><br>⚡ Fun fact: I enjoy creating modern, animated, and user-friendly web experiences.
 
